@@ -1,7 +1,7 @@
 Package: confidenceSim
 Title: Highly Customizable, Parallelized Simulations of Frequentist
         Confidence Clinical Trials
-Version: 0.1.0
+Version: 0.1.1
 Authors@R: 
     person("Freda", "Werdiger", , "freda.werdiger@unimelb.edu.au", role = c("aut", "cre"),
            comment = c(ORCID = "0000-0002-5535-7117"))
@@ -9,10 +9,10 @@ Description: Simulate one or many frequentist confidence clinical trials
     based on a specified set of parameters.  From a two-arm, single-stage
     trial to a perpetually run Adaptive Platform Trial, this package
     offers vast flexibility to customize your trial and observe
-    operational characterisitics over thousands of instances.
+    operational characteristics over thousands of instances.
 License: MIT + file LICENSE
 Encoding: UTF-8
-Language: es
+Language: en
 RoxygenNote: 7.3.2
 Imports: confidenceCurves (>= 0.2.0), genodds (>= 1.1.2), rpact (>=
         4.0.0)
@@ -23,9 +23,9 @@ Suggests: dplyr (>= 1.1.4), knitr, parallel (>= 4.3.2), pbapply (>=
 VignetteBuilder: knitr
 Config/testthat/edition: 3
 NeedsCompilation: no
-Packaged: 2025-10-21 11:34:52 UTC; fwerdiger
+Packaged: 2026-09-01 00:18:43 UTC; fwerdiger
 Author: Freda Werdiger [aut, cre] (ORCID:
     <https://orcid.org/0000-0002-5535-7117>)
 Maintainer: Freda Werdiger <freda.werdiger@unimelb.edu.au>
 Repository: CRAN
-Date/Publication: 2025-10-25 12:20:07 UTC
+Date/Publication: 2026-09-01 08:00:03 UTC
